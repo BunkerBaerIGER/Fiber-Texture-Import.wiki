@@ -37,5 +37,4 @@ Rename your normalmap image exactly like youre "colormap" and add "_n" at the en
 # 
 
 7. Press [Create GDT] and you are done!<br>
-   Open Bo3 Mod Tools and waittill gdtDB: successfully updated database.<br>
-   
+   Open Bo3 Mod Tools and waittill gdtDB: successfully updated database.
