@@ -2,7 +2,7 @@
 
 
 ![](https://imgur.com/uHFEqrI.png)
-1. Chose your Bo3 Root Folder (...\steam\steamapps\common\Call of Duty Black Ops III)
+1. Choose your Bo3 Root Folder (...\steam\steamapps\common\Call of Duty Black Ops III)
 # 
 
 
@@ -22,7 +22,7 @@
 # 
 
 ![](https://imgur.com/WM7Bv1s.png)
-5. Chose your images and press [Convert]
+5. Choose your images and press [Convert]
 #
 
 ![](https://imgur.com/6TlssJ0.png)
