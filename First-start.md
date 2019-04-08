@@ -1,7 +1,7 @@
 <h1>The first start!</h1>
 
 
-![](https://imgur.com/uHFEqrI.png)
+![](https://imgur.com/C9xK787.png)
 1. Choose your Bo3 Root Folder (...\steam\steamapps\common\Call of Duty Black Ops III)
 # 
 
