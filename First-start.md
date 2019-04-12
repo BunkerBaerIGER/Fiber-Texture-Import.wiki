@@ -32,7 +32,6 @@ Rename your normalmap image exactly like youre "colormap" and add "_n" at the en
 
 ![](https://imgur.com/JoowsFa.png)
 6. Go to Texture Import and open your converted images.tiff files
-   - Only (*.tiff) files are supported
    - Normalmap file not needed
 # 
 
